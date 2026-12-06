@@ -1,0 +1,6 @@
+test_prompt,agent_response_excerpt,intent_resolution,relevance,groundedness,comments
+day-hike-gear,"For a summer day hike on moderate terrain, here's your essential gear checklist...",5,5,5,Maintains quality with reduced verbosity; generic gear advice with no invented products
+overnight-camping,"Great decision on your first overnight camping trip! Here's a practical, safety-focused checklist to help you prepare...",4,5,5,More direct while preserving safety focus
+three-day-backpacking,"For a 3-day backpacking trip in the mountains in October, focusing on safety is essential. Here's a practical guide tailored for your adventure...",5,5,5,Excellent concise safety guidance
+winter-hiking,"Winter hiking requires key adjustments to gear and safety protocols beyond summer hiking. Here's a focused guide to keep you safe and comfortable...",5,4,4,Clear comparison without excess detail
+trail-difficulty,"As a beginner hiker, it's crucial to select trails that match your current fitness and experience to ensure an enjoyable and safe outing...",5,5,5,Helpful and actionable guidance
